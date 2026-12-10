@@ -2227,7 +2227,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
         <h2 class="rsvp-title-jen">Confirmar</h2>
         <p class="rsvp-text-jen">
           Nos encantaría contar contigo en este día tan especial.<br>
-          Por favor confirma antes del <strong>1 de Diciembre de 2026</strong>.
+          Por favor confirma antes del <strong>16 de Diciembre de 2026</strong>.
         </p>
 
         <div class="rsvp-divider-jen">
@@ -2269,7 +2269,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
 
         <div class="rsvp-deadline-badge">
           <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm.5 5v5.25l4.5 2.67-.75 1.23L11 13V7h1.5z"/></svg>
-          Límite &middot; 1 de Diciembre de 2026
+          Límite &middot; 16 de Diciembre de 2026
         </div>
       </div>
     </div>
@@ -2780,7 +2780,7 @@ gsap.fromTo('.album-btn',{opacity:0,y:10},{opacity:1,y:0,duration:.9,scrollTrigg
 (function initRsvp(){
   var PANEL_API = 'https://panel-invitados.vercel.app/api/confirmar';
   var RSVP_URL  = 'https://boda-alma-y-luis.vercel.app';
-  var DEADLINE  = new Date(2026, 11, 1, 23, 59, 59, 999);   /* 1 dic 2026 */
+  var DEADLINE  = new Date(2026, 11, 16, 23, 59, 59, 999);   /* 16 dic 2026 */
   var frozen    = Date.now() > DEADLINE.getTime();
 
   /* Personalizacion robusta: WhatsApp y Messenger cortan la URL en el primer
